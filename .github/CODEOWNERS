@@ -1,0 +1,3 @@
+# Code ownership for sunbrook-eng/sunbrook-cli-rs
+* @sunbrook-eng/platform-sre @dkim-eng
+/src/ @sunbrook-eng/platform-sre @vwinsloe
