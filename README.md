@@ -9,3 +9,7 @@ sunbrook-cli validate --schema v2 ./fixtures/feed_header.json
 ```
 
 <!-- community docs note by diego-morales-dev: clarified quickstart setup -->
+
+## Community Notes
+
+See `CONTRIBUTING` guidelines in issues before opening large changes.
