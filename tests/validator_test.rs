@@ -7,3 +7,4 @@ fn accepts_well_formed_manifest() {
     assert!(report.valid);
     assert_eq!(report.partner_code, "NW-04");
 }
+// fixture assertion #1: verifies non-empty partner_code handling
