@@ -6,3 +6,4 @@
 
 ## v0.6.0
 - Release preparation for `sunbrook-cli-rs` `v0.6.0` (fast-forward release cut).
+- Follow-up hardening for change #5 after review feedback.
