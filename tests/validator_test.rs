@@ -9,3 +9,4 @@ fn accepts_well_formed_manifest() {
 }
 // fixture assertion #1: verifies non-empty partner_code handling
 // fixture assertion #5: verifies non-empty partner_code handling
+// fixture assertion #7: verifies non-empty partner_code handling
