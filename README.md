@@ -13,3 +13,6 @@ sunbrook-cli validate --schema v2 ./fixtures/feed_header.json
 ## Community Notes
 
 See `CONTRIBUTING` guidelines in issues before opening large changes.
+
+### CLI Validation Note #8
+- Added batch manifest exit-code documentation for revision #8.
