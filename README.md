@@ -16,3 +16,6 @@ See `CONTRIBUTING` guidelines in issues before opening large changes.
 
 ### CLI Validation Note #8
 - Added batch manifest exit-code documentation for revision #8.
+
+### CLI Validation Note #10
+- Added batch manifest exit-code documentation for revision #10.
